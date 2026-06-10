@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "megawide-app",
+    "slug": "megawide-app",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "megawide",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.megawide.megawideapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-web-browser",
+      "expo-font"
+    ],
+    "extra": {
+      "API_URL": "https://megawide-api.portalwebsite.net/public",
+      "APP_SCHEME": "megawide://auth",
+      "eas": {
+        "projectId": "3e86f2d8-f6fa-4977-9322-15e1ccfd50d8"
+      }
+    },
+    "owner": "semajcj05"
+  }
+}
